@@ -45,7 +45,7 @@ The V2 brief lives at `docs/828_CLIENT_BRIEF_V2.md`. Read it before any page-lev
 ### Standing rules
 - **Production-only push policy:** "Commit and push", "push", "make it live", or "push to 828construction(s).com" means commit current work and push to `main` only.
 - **Keep the dev server running (Brian, 2026-07-08):** At session start, verify that `http://localhost:3001` is the actual 828 site, not merely that the port responds. Start `npm run dev` in the background if it is free. If another project owns port 3001, leave it untouched, run 828 on `http://localhost:3011`, and report the fallback URL. Leave the 828 server running when the session ends.
-- **Dual-machine workflow:** Brian works on this repo from BOTH a Windows desktop PC (`C:\Users\kingt\Desktop\Projects\828_website`) and a Mac laptop (`/Users/brianaiad/Code/Projects/828_website`), syncing through GitHub (`brian-aiad/828_Construction_Website`). At the START of every session: `git fetch` and fast-forward if behind before doing any work. At the END of any session that changed files: commit and push so the other machine picks it up. Never leave finished work sitting uncommitted — it strands the other machine on stale files.
+- **Dual-machine workflow:** Brian works on this repo from BOTH a Windows desktop PC (`C:\Users\kingt\Desktop\Projects\828`) and a Mac laptop (`/Users/brianaiad/Code/Projects/828`), syncing through GitHub (`brian-aiad/828_Construction_Website`). At the START of every session: `git fetch` and fast-forward if behind before doing any work. At the END of any session that changed files: commit and push so the other machine picks it up. Never leave finished work sitting uncommitted — it strands the other machine on stale files.
 - **Deploy environment:** The single official environment is `828constructions.com` — Vercel project `828-construction-website`, deployed from `main`. Validate changes locally and pass `npm run preflight:full` before every production push.
 - **Local dev URL:** Prefer `http://localhost:3001` for this repo. `npm run dev` is pinned to `next dev -p 3001`; when that port belongs to another local app, use `npx next dev -p 3011` and verify the 828 page identity before judging changes. Port `3000` also belongs to another local app.
 - All factual data traces to `lib/constants.ts`.
@@ -105,7 +105,7 @@ A page is not done until ALL of these are true:
 3. **`npm run preflight:full` exits 0** — this runs `next build` + tests ALL 9 routes. Not just the changed page.
 4. Production build (via `npx next start -p 4000`) Lighthouse: Performance ≥85, Accessibility ≥95
 5. The page has been scrolled end-to-end at both viewports with no dead zones, overflow, or stacked content
-6. The shared `Projects/828-construction/CONTEXT.md` has been updated with the verified result, commit, checks, and remaining work
+6. The shared `Projects/828/CONTEXT.md` has been updated with the verified result, commit, checks, and remaining work
 7. Phase 4.5 visual audit: every major section has a PASS file with all 5 questions answered affirmatively, AND the functional-qa duplicateHeadings array is empty.
 8. **/design-critique and /accessibility-review run as subagents** — block deploy if A11y score drops below 95
 
@@ -158,7 +158,7 @@ These dated entries preserve earlier implementation history. Read and update the
 
 ## Current shared context
 
-Follow [AGENTS.md](AGENTS.md) and the shared `WORKFLOW.md`. Read and update `AI_Brain/Projects/828-construction/CONTEXT.md` for current status, checks, decisions, and next steps.
+Follow [AGENTS.md](AGENTS.md) and the shared `WORKFLOW.md`. Read and update `AI_Brain/Projects/828/CONTEXT.md` for current status, checks, decisions, and next steps.
 
 The tracked files in `.claude/project-context/` are historical source notes. Preserve them and consult them only for a specific earlier decision; do not maintain a second current-status stream there.
 

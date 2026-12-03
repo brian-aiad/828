@@ -10,8 +10,8 @@ Use the existing checkout in the real local folder for this device:
 
 | Device | Canonical folder |
 | --- | --- |
-| Windows | `C:\Users\kingt\Desktop\Projects\828_website` |
-| Mac | `/Users/brianaiad/Code/Projects/828_website` |
+| Windows | `C:\Users\kingt\Desktop\Projects\828` |
+| Mac | `/Users/brianaiad/Code/Projects/828` |
 
 These are actual project directories. Keep the same relative project names and committed source on both computers; the parent location differs because the Mac Desktop syncs to iCloud. Shared context stays in OneDrive. The same repository and `main` commit provide the shared source history.
 
@@ -28,7 +28,7 @@ At session start, open this folder, inspect `git status`, and fetch `origin`. Fa
 | `docs/`, `design/` | Handoffs, technical documentation, client direction, and design references. |
 | `scripts/`, `tests/` | Development tools, build audits, and regression tests. |
 
-All 54 original Torrance files are preserved in the shared brain at `Projects/828-construction/Assets/Originals/Torrance-Residence/`, with original filenames and source provenance in `MANIFEST.json`. Every original was read and SHA-256 verified on Windows and Mac before the duplicate project-root folder was retired; `RETIREMENT.json` records that verification and completed removal. Website-ready versions remain in `public/images/projects/torrance-residence/`. Other original residence folders and research material must be reviewed for provenance before any reorganization.
+All 54 original Torrance files are preserved in the shared brain at `Projects/828/Assets/Originals/Torrance-Residence/`, with original filenames and source provenance in `MANIFEST.json`. Every original was read and SHA-256 verified on Windows and Mac before the duplicate project-root folder was retired; `RETIREMENT.json` records that verification and completed removal. Website-ready versions remain in `public/images/projects/torrance-residence/`. Other original residence folders and research material must be reviewed for provenance before any reorganization.
 
 ## Commands
 
@@ -38,7 +38,7 @@ Use Node 22 and the package scripts: `npm run dev` (port 3001), `npm run lint`, 
 
 Start with [AI workflow and shared context](../AGENTS.md), including the shared `WORKFLOW.md` and the project context below.
 
-Read `AI_Brain/START_HERE.md`, then `AI_Brain/Projects/828-construction/CONTEXT.md`. The shared brain is in OneDrive `Downloads/AI_Brain` (on macOS, under `~/Library/CloudStorage/OneDrive-Personal`). Keep current decisions, commit, validation results, remaining work, and source-asset references there. If sync is unavailable, report that limitation and reconcile the shared note when access returns.
+Read `AI_Brain/START_HERE.md`, then `AI_Brain/Projects/828/CONTEXT.md`. The shared brain is in OneDrive `Downloads/AI_Brain` (on macOS, under `~/Library/CloudStorage/OneDrive-Personal`). Keep current decisions, commit, validation results, remaining work, and source-asset references there. If sync is unavailable, report that limitation and reconcile the shared note when access returns.
 
 Keep repository documentation useful on GitHub. Keep credentials, private configuration, dependency folders, build output, and local databases out of the shared brain and commits.
 
