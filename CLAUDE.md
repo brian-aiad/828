@@ -38,15 +38,15 @@ The V2 brief lives at `docs/828_CLIENT_BRIEF_V2.md`. Read it before any page-lev
 
 ### Git & deploy policy (LOCKED — August 2026, Brian's explicit instruction)
 - This is a production-only repository. The only deployment branch is `main`.
-- Pushing `main` auto-deploys the official site, https://828constructions.com, through the Vercel project `828-construction-website`.
+- Pushing `main` auto-deploys the official site, https://828constructions.com, through the Vercel project `828`.
 - Never push or deploy without Brian explicitly asking to push, publish, deploy, or make the work live.
 - Retired staging branches and projects must not be recreated.
 
 ### Standing rules
 - **Production-only push policy:** "Commit and push", "push", "make it live", or "push to 828construction(s).com" means commit current work and push to `main` only.
 - **Keep the dev server running (Brian, 2026-07-08):** At session start, verify that `http://localhost:3001` is the actual 828 site, not merely that the port responds. Start `npm run dev` in the background if it is free. If another project owns port 3001, leave it untouched, run 828 on `http://localhost:3011`, and report the fallback URL. Leave the 828 server running when the session ends.
-- **Dual-machine workflow:** Brian works on this repo from BOTH a Windows desktop PC (`C:\Users\kingt\Desktop\Projects\828`) and a Mac laptop (`/Users/brianaiad/Code/Projects/828`), syncing through GitHub (`brian-aiad/828_Construction_Website`). At the START of every session: `git fetch` and fast-forward if behind before doing any work. At the END of any session that changed files: commit and push so the other machine picks it up. Never leave finished work sitting uncommitted — it strands the other machine on stale files.
-- **Deploy environment:** The single official environment is `828constructions.com` — Vercel project `828-construction-website`, deployed from `main`. Validate changes locally and pass `npm run preflight:full` before every production push.
+- **Dual-machine workflow:** Brian works on this repo from BOTH a Windows desktop PC (`C:\Users\kingt\Desktop\Projects\828`) and a Mac laptop (`/Users/brianaiad/Code/Projects/828`), syncing through GitHub (`brian-aiad/828`). At the START of every session: `git fetch` and fast-forward if behind before doing any work. At the END of any session that changed files: commit and push so the other machine picks it up. Never leave finished work sitting uncommitted — it strands the other machine on stale files.
+- **Deploy environment:** The single official environment is `828constructions.com` — Vercel project `828`, deployed from `main`. Validate changes locally and pass `npm run preflight:full` before every production push.
 - **Local dev URL:** Prefer `http://localhost:3001` for this repo. `npm run dev` is pinned to `next dev -p 3001`; when that port belongs to another local app, use `npx next dev -p 3011` and verify the 828 page identity before judging changes. Port `3000` also belongs to another local app.
 - All factual data traces to `lib/constants.ts`.
 - Production build only for verification (port 4000).
